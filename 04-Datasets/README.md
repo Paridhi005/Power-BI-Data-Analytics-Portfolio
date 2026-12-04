@@ -1,6 +1,20 @@
 # Datasets
 
-This folder contains datasets used for Power BI exercises, data modeling, visualization, and analytical projects.
+This folder contains Excel datasets supporting Power BI practice reports and analytical projects.
+
+## Available Datasets
+
+| Dataset | Associated Exercise |
+|---|---|
+| `Apocolypse Food Prep` | Building First Visualization |
+| `Apocolypse Food Prep - Power Query Editor Tutorial` | Power Query |
+| `Apocolypse Food Prep - Relationship Tutorial` | Relationships |
+| `Apocolypse Food Prep - DAX Tutorial` | DAX |
+| `Apocolypse Food Prep - Drill Down Tutorial` | Drill Down |
+| `Apocolypse Food Prep - Conditional Formatting Tutorial` | Conditional Formatting |
+| `Apocolypse Food Prep - Bins Lists Tutorial` | Bins and Lists |
+| `Apocolypse Food Prep - Visualizations Tutorial` | Popular Visualizations |
+| `Power BI - Final Project` | Final Project |
 
 ## Dataset Usage
 
@@ -13,8 +27,3 @@ Datasets may support:
 - Dashboard Development
 - Business Analysis
 
-## Documentation
-
-Where applicable, each dataset will be documented with its source, purpose, and associated project.
-
-Only datasets that are appropriate to share publicly will be included.
