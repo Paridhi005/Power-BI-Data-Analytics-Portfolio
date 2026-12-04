@@ -3,8 +3,7 @@
 
 An interactive Microsoft Power BI dashboard analyzing survey responses from **630 global data professionals** to uncover trends in compensation, career entry barriers, programming language preferences, and workplace satisfaction[cite: 3].
 
-## Files in This Folder
-- **Report:** `Power_BI_Final_Project.pbix`
+## In folder **04-Datasets**
 - **Dataset:** `Power BI - Final Project.xlsx` (Sheet: `Data Professional Survey` — 630 records across 27 survey fields)[cite: 1, 2, 3]
 
 ---
