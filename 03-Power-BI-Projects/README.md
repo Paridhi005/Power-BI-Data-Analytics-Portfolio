@@ -2,18 +2,17 @@
 
 This section showcases practical data analytics projects developed using Microsoft Power BI.
 
-## Project Documentation
+## Available Projects
 
-Each project will include, where applicable:
+### Power BI Final Project
 
-- Business Problem
-- Project Objectives
-- Dataset Description
-- Data Cleaning and Transformation
-- Data Modeling
-- DAX Calculations
-- Interactive Dashboard
-- Key Insights and Findings
+**Report:** `Power_BI_Final_Project.pbix`
+
+A practical Power BI project demonstrating the application of data preparation, analysis, and visualization techniques.
+
+**Supporting Dataset:** `Power BI - Final Project.xlsx`
+
+Further project documentation, including the business problem, analytical approach, dashboard screenshots, and key findings, will be added after project review.
 
 ## Objective
 
