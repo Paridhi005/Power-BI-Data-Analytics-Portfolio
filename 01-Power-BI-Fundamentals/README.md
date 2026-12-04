@@ -2,6 +2,18 @@
 
 This section contains practical exercises covering the foundational features of Microsoft Power BI.
 
+## Available Reports
+
+| Report | Concepts Demonstrated |
+|---|---|
+| `Building_First_Visualization.pbix` | Creating visual reports |
+| `Drill_Down_Analysis.pbix` | Drill-down functionality |
+| `Conditional_Formatting.pbix` | Conditional formatting |
+| `Bins_and_Lists.pbix` | Bins and lists |
+| `Popular_Visualizations.pbix` | Common Power BI visualizations |
+
+**Dataset:** Supporting Excel files are available in `04-Datasets`.
+
 ## Topics Covered
 
 - Power BI Desktop Interface
